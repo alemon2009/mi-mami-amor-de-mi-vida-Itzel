@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mamá, también te toca bailar ♡</title>
+
+<style>
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+:root {
+    --dorado: #dfb66c;
+    --violeta: #514064;
+    --crema: #fff8ed;
+    --texto: #5c4358;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+
+    color: var(--texto);
+
+    background: linear-gradient(
+        145deg,
+        #fff7eb,
+        #eee1f2
+    );
+
+    overflow-x: hidden;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--dorado);
+    outline-offset: 4px;
+}
+
+h1, h2 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+}
+
+h1 {
+    font-size: clamp(35px, 6vw, 65px);
+}
+
+h2 {
+    font-size: clamp(26px, 4vw, 38px);
+}
+
+p {
+    line-height: 1.75;
+}
+
+.oculto {
+    display: none !important;
+}
+
+.boton {
+    background: #fff3dc;
+    color: #69435c;
+
+    border: 1px solid #dfbc7c;
+    border-radius: 30px;
+
+    padding: 12px 21px;
+    margin: 8px;
+
+    box-shadow: 0 4px 16px #30203626;
+
+    transition:
+        background 0.3s,
+        transform 0.3s;
+}
+
+.boton:hover {
+    background: #ffe8b8;
+    transform: translateY(-2px);
+}
+
+.contenedor {
+    max-width: 860px;
+    margin: auto;
+
+    text-align: center;
+
+    padding: 25px 18px 90px;
+}
+
+.seccion {
+    padding: 45px 0;
+}
+
+/* =====================================
+   PORTADA: MAMÁ E HIJA
+===================================== */
+
+.portada {
+    min-height: 100vh;
+    min-height: 100svh;
+
+    background:
+        linear-gradient(
+            rgba(26, 20, 62, 0.30),
+            rgba(26, 20, 62, 0.40)
+        ),
+        url("imagenes/mama_hija_danzando.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #fff5df;
+
+    padding: 35px 20px;
+}
+
+.portada h1 {
+    color: #fff0c8;
+
+    max-width: 850px;
+
+    margin: 25px auto;
+
+    text-shadow:
+        0 3px 18px rgba(20, 10, 35, 0.85);
+}
+
+.portada .descripcion-portada {
+    max-width: 570px;
+
+    font-size: clamp(16px, 2vw, 19px);
+    line-height: 1.7;
+
+    margin: 15px auto 20px;
+
+    color: #fff8ed;
+
+    text-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.75);
+}
+
+.estrellas {
+    color: #ffe0a3;
+
+    font-size: 28px;
+    letter-spacing: 6px;
+}
+
+/* =====================================
+   INVITACIÓN
+===================================== */
+
+.portada .invitacion {
+    font-size: 14px;
+    font-weight: 400;
+
+    letter-spacing: 0.5px;
+
+    margin: 10px auto 5px;
+
+    color: #fff0d4;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* =====================================
+   CORAZÓN DORADO
+===================================== */
+
+.corazon-boton {
+    width: 85px;
+    height: 85px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 5px auto;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    color: #ffe1a3;
+
+    font-size: 76px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    text-shadow:
+        0 0 12px rgba(255, 215, 140, 0.7),
+        0 0 28px rgba(255, 190, 100, 0.35);
+
+    animation:
+        latidoCorazon 2.5s ease-in-out infinite;
+
+    transition: filter 0.3s;
+}
+
+.corazon-boton:hover {
+    filter: brightness(1.2);
+}
+
+.corazon-boton:focus-visible {
+    outline: 3px solid #ffe1a3;
+    outline-offset: 5px;
+    border-radius: 50%;
+}
+
+@keyframes latidoCorazon {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.10);
+    }
+}
+
+/* =====================================
+   CARTAS
+===================================== */
+
+.papel {
+    background: var(--crema);
+
+    padding: clamp(25px, 6vw, 58px);
+
+    text-align: left;
+
+    border: 1px solid #e8d2b4;
+    border-radius: 10px;
+
+    box-shadow:
+        0 15px 35px rgba(62, 33, 66, 0.11);
+}
+
+.papel h2 {
+    text-align: center;
+    color: #83567c;
+}
+
+.papel p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.firma {
+    text-align: right;
+    font-style: italic;
+
+    color: #83567c;
+
+    margin-top: 30px;
+}
+
+/* =====================================
+   REPRODUCTOR DE MÚSICA
+===================================== */
+
+.controles-musica {
+    position: sticky;
+
+    top: 7px;
+    z-index: 30;
+
+    text-align: center;
+
+    background: rgba(255, 248, 237, 0.85);
+    border-radius: 30px;
+
+    padding: 5px;
+}
+
+.controles-musica .boton {
+    font-size: 14px;
+    padding: 9px 15px;
+}
+
+#estadoMusica {
+    font-size: 12px;
+    margin: 2px;
+
+    color: #765a6c;
+}
+
+/* =====================================
+   DANZA Y ONDAS
+===================================== */
+
+.escenario {
+    background: linear-gradient(
+        145deg,
+        #413153,
+        #7d5b79
+    );
+
+    color: #fff4df;
+
+    padding: 38px 20px;
+    border-radius: 25px;
+}
+
+.escenario h2 {
+    color: #ffe2a5;
+}
+
+.ondas {
+    height: 170px;
+
+    position: relative;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+}
+
+.onda {
+    position: absolute;
+
+    border: 2px solid #f8d58c;
+    border-radius: 50%;
+
+    width: 70px;
+    height: 70px;
+
+    opacity: 0;
+}
+
+.ondas.bailando .onda {
+    animation: expandir 4s infinite;
+}
+
+.onda:nth-child(2) {
+    animation-delay: 1.3s !important;
+}
+
+.onda:nth-child(3) {
+    animation-delay: 2.6s !important;
+}
+
+@keyframes expandir {
+    0% {
+        transform: scale(.3);
+        opacity: .8;
+    }
+
+    100% {
+        transform: scale(5);
+        opacity: 0;
+    }
+}
+
+.bailarina {
+    font-size: 58px;
+    z-index: 1;
+}
+
+/* =====================================
+   TESOROS DE MAMÁ
+===================================== */
+
+.tesoros,
+.fotografias {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(185px, 1fr));
+
+    gap: 15px;
+}
+
+.tesoro {
+    background: #fff9ef;
+
+    border: 1px solid #e5c9a5;
+    border-radius: 16px;
+
+    padding: 20px;
+    min-height: 100px;
+
+    color: #78516a;
+}
+
+.tesoro:disabled {
+    opacity: .8;
+    cursor: default;
+}
+
+.corona {
+    font-size: 34px;
+    min-height: 70px;
+
+    margin: 20px;
+}
+
+/* =====================================
+   LUGAR SEGURO
+===================================== */
+
+.lugar-seguro {
+    min-height: 680px;
+
+    background:
+        linear-gradient(
+            rgba(20, 15, 40, 0.12),
+            rgba(20, 15, 40, 0.22)
+        ),
+        url("imagenes/mama_hija_danzando.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px 15px;
+
+    color: #fff6e7;
+}
+
+/* Sin recuadro grande */
+
+.refugio {
+    width: 100%;
+    max-width: 650px;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+/* Título limpio */
+
+.refugio h2 {
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 500;
+
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+
+    color: #fff8ee;
+
+    text-shadow:
+        0 2px 12px rgba(0, 0, 0, 0.65);
+
+    margin-bottom: 18px;
+}
+
+/* Descripción */
+
+.refugio > p:not(#mensajeNina) {
+    font-size: 15px;
+    font-weight: 400;
+
+    max-width: 450px;
+    margin: 0 auto 35px;
+
+    color: #fff8ed;
+
+    line-height: 1.7;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Mensaje de su niña interior */
+
+#mensajeNina {
+    font-size: clamp(17px, 2vw, 22px);
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    max-width: 480px;
+    min-height: 85px;
+
+    margin: 20px auto 30px;
+    padding: 12px 18px;
+
+    background: rgba(20, 15, 40, 0.22);
+
+    border: none;
+    border-radius: 12px;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.8);
+
+    transition: opacity 0.8s ease;
+}
+
+#mensajeNina.desvanecer {
+    opacity: 0;
+}
+
+.refugio .boton {
+    font-size: 14px;
+    font-weight: 500;
+
+    padding: 12px 22px;
+
+    background: rgba(255, 248, 235, 0.92);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 30px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* =====================================
+   ÁLBUM
+===================================== */
+
+.foto {
+    background: white;
+
+    padding: 9px 9px 22px;
+
+    box-shadow:
+        0 8px 20px rgba(51, 32, 55, 0.15);
+}
+
+.foto img {
+    width: 100%;
+    height: 190px;
+
+    object-fit: cover;
+}
+
+.foto-vacia {
+    height: 190px;
+
+    background: #f0e0e8;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 40px;
+}
+
+/* =====================================
+   PORTAL: MAMÁ BAILANDO LIBRE
+===================================== */
+
+.portal {
+    position: fixed;
+
+    inset: 0;
+    z-index: 1000;
+
+    background:
+        linear-gradient(
+            rgba(23, 16, 45, 0.13),
+            rgba(23, 16, 45, 0.30)
+        ),
+        url("imagenes/mama_libre.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+/* Frases flotantes */
+
+#mensajePortal {
+    position: absolute;
+
+    top: 40%;
+    left: 50%;
+
+    transform: translate(-50%, -40%);
+
+    width: max-content;
+    max-width: min(520px, 85vw);
+
+    color: #fff8e9;
+
+    text-align: center;
+
+    font-size: clamp(19px, 3vw, 28px);
+    line-height: 1.55;
+
+    text-shadow:
+        0 2px 9px rgba(22, 11, 32, 0.9);
+
+    padding: 13px 20px;
+
+    background: rgba(28, 21, 58, 0.46);
+
+    border-radius: 18px;
+
+    opacity: 0;
+
+    transition:
+        opacity 1.5s,
+        transform 1.5s;
+
+    pointer-events: none;
+}
+
+#mensajePortal.visible {
+    opacity: 1;
+
+    transform: translate(-50%, -50%);
+}
+
+.portal-titulo {
+    position: absolute;
+
+    top: 15px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #fff1d5;
+
+    text-shadow:
+        0 2px 7px rgba(33, 17, 44, 0.9);
+
+    font-size: 14px;
+    text-align: center;
+
+    width: 90%;
+}
+
+#cerrarPortal {
+    position: absolute;
+
+    bottom: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    white-space: nowrap;
+    max-width: 95vw;
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .portada {
+        padding: 30px 15px;
+    }
+
+    .portada h1 {
+        font-size: 36px;
+    }
+
+    .seccion {
+        padding: 30px 0;
+    }
+
+    .refugio {
+        padding: 16px;
+    }
+
+    .refugio h2 {
+        font-size: 25px;
+    }
+
+    .refugio > p:not(#mensajeNina) {
+        font-size: 14px;
+    }
+
+    #mensajeNina {
+        font-size: 17px;
+        padding: 10px;
+    }
+
+    #cerrarPortal {
+        bottom: 12px;
+        font-size: 13px;
+        padding: 10px;
+    }
+}
+
+/* =====================================
+   ACCESIBILIDAD
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .corazon-boton {
+        animation: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     PORTADA
+===================================== -->
+
+<section class="portada" id="inicio">
+
+    <div class="estrellas">
+        ✦ ♡ ∞ ♡ ✦
+    </div>
+
+    <h1>
+        Mami, mereces la vida de una verdadera reina.
+    </h1>
+
+    <p class="descripcion-portada">
+        Porque has dedicado tantos años a cuidar de todos,
+        hoy quiero recordarte que tu felicidad también importa.
+    </p>
+
+    <p class="invitacion">
+        Toca mi corazón, mami ♡
+    </p>
+
+    <button
+        type="button"
+        class="corazon-boton"
+        id="abrir"
+        aria-label="Abrir mi regalo para mamá">
+        ♥
+    </button>
+
+</section>
+
+<!-- =====================================
+     CONTENIDO PRINCIPAL
+===================================== -->
+
+<main class="contenedor oculto" id="contenido">
+
+<!-- MÚSICA -->
+
+<div class="controles-musica">
+
+    <button class="boton" id="botonMusica">
+        ♫ Reproducir nuestra canción
+    </button>
+
+    <p id="estadoMusica">
+        Nuestra canción: Mil Años (Versión Salsa) ♡
+    </p>
+
+</div>
+
+<audio id="musica" loop preload="auto">
+    <source
+        src="musica/mil_amos.m4a"
+        type="audio/mp4">
+</audio>
+
+<!-- =====================================
+     CARTA PRINCIPAL
+===================================== -->
+
+<section class="seccion" id="carta">
+
+    <article class="papel">
+
+        <h2>Para el amor de mi vida: mi mami ♡</h2>
+
+        <p>Mami:</p>
+
+        <p>
+            Quiero regalarte algo que sea solamente tuyo.
+            No porque hoy sea una fecha especial, sino porque
+            a veces la vida pasa tan rápido que olvidamos
+            detenernos a mirar a las personas maravillosas
+            que tenemos enfrente.
+        </p>
+
+        <p>
+            Y yo quiero que hoy te mires a ti.
+        </p>
+
+        <p>
+            Te he visto levantarte incluso cuando estabas
+            preocupada. Te he visto pensar en nosotros,
+            en la comida, en la casa, en lo que falta
+            y en lo que viene.
+        </p>
+
+        <p>
+            También he visto esas noches difíciles,
+            esa mirada que intenta ocultar el cansancio
+            para que los demás estemos bien.
+        </p>
+
+        <p>
+            Quiero que sepas que yo sí lo veo, mamá.
+            Y que nada de eso ha sido pequeño.
+        </p>
+
+        <p>
+            Me diste oportunidades que no llegaron solas.
+            Me acompañaste hasta terminar mi carrera.
+            Me cuidaste de niña y todavía, siendo adulta,
+            sigues encontrando maneras de darme lo mejor de ti.
+        </p>
+
+        <p>
+            Pero hoy quiero recordarte algo:
+            <strong>
+                no tienes que seguir entregándote por completo
+                para demostrar cuánto amas.
+            </strong>
+        </p>
+
+        <p>
+            Tus sueños importan.
+            Tus ganas importan.
+            Tu descanso importa.
+            Tu alegría importa.
+        </p>
+
+        <p>
+            Sé que cerrar tu negocio ha dolido.
+            Pero un negocio que termina no borra todo
+            lo que construiste, ni lo que aprendiste,
+            ni la mujer capaz que eres.
+        </p>
+
+        <p>
+            <strong>
+                Un capítulo que se cierra no convierte
+                tu historia en un fracaso.
+            </strong>
+        </p>
+
+        <p>
+            Quisiera que te permitieras volver a hacer
+            cosas solamente porque te hacen feliz.
+        </p>
+
+        <p>
+            Bailar sin pedir permiso.
+            Reírte fuerte.
+            Elegir por ti.
+            Ponerte primero algunas veces sin sentir culpa.
+        </p>
+
+        <p>
+            No te escribo esto para exigirte que cambies
+            de un día a otro.
+        </p>
+
+        <p>
+            Te lo escribo porque mereces una vida
+            donde también haya espacio para ti.
+        </p>
+
+        <p>
+            Yo todavía estoy construyendo mi camino,
+            mami. No tengo todo resuelto aun, pero tengo
+            un deseo enorme:
+        </p>
+
+        <p>
+            Algún día quiero devolverte un poquito
+            de toda la tranquilidad, las oportunidades
+            y el amor que me has regalado, sin medida alguna.
+        </p>
+
+        <p>
+            <strong>
+                Eres mucho más que todo lo que
+                has tenido que cargar.
+            </strong>
+        </p>
+
+        <p>
+            Y cuando bailemos juntas, quiero que recuerdes:
+            el alma no tiene edad cuando encuentra su música.
+        </p>
+
+        <p class="firma">
+            Te amo con toda mi vida.<br>
+            Tu niña que te ama, Ale ♡
+        </p>
+
+    </article>
+
+    <button class="boton" data-ir="danza">
+        💃 Sigamos bailando
+    </button>
+
+</section>
+
+<!-- =====================================
+     DANZA
+===================================== -->
+
+<section class="seccion" id="danza">
+
+    <div class="escenario">
+
+        <h2>El alma se siente en tu propia danza</h2>
+
+        <p>
+            El baile no nos pide ser perfectas.
+            Nos deja sentir, respirar, movernos
+            y volver a nosotras mismas.
+        </p>
+
+        <div class="ondas" id="ondas">
+
+            <span class="onda"></span>
+            <span class="onda"></span>
+            <span class="onda"></span>
+
+            <div class="bailarina">💃</div>
+
+        </div>
+
+        <button class="boton" id="bailar">
+            ✨ Que empiece tu lindo baile
+        </button>
+
+        <p id="fraseDanza">
+            Hoy no tienes que bailar para nadie.
+            Baila por ti.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     TESOROS
+===================================== -->
+
+<section class="seccion" id="tesoros">
+
+    <h2>Cosas que admiro de ti ♡</h2>
+
+    <p>
+        Descubre cada pequeño tesoro
+        que has dejado en mi vida.
+    </p>
+
+    <div class="tesoros" id="listaTesoros"></div>
+
+    <div class="corona" id="corona">👑</div>
+
+    <p id="mensajeTesoros" aria-live="polite">
+        Tu historia está llena de luz.
+    </p>
+
+</section>
+
+<!-- =====================================
+     SU NIÑA INTERIOR
+===================================== -->
+
+<section class="seccion" id="nina">
+
+    <div class="lugar-seguro">
+
+        <div class="refugio">
+
+            <h2>Para la niña que aún vive en ti ♡</h2>
+
+            <p>
+                Aquí no tienes que complacer a nadie.
+                Puedes jugar, descansar, equivocarte
+                y bailar a tu manera.
+            </p>
+
+            <p id="mensajeNina" aria-live="polite">
+                Mereces disfrutar de las cosas bonitas,
+                bella reina. Solo por ser tú.
+            </p>
+
+            <button class="boton" id="otraFrase">
+                ✨ Otra estrellita
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     ÁLBUM
+===================================== -->
+
+<section class="seccion" id="recuerdos">
+
+    <h2>Nuestros recuerdos, nuestros pasos ♡</h2>
+
+    <p>
+        Un álbum que podemos llenar de momentos
+        en los que la vida se sintió como una canción.
+    </p>
+
+    <div class="fotografias" id="fotografias"></div>
+
+</section>
+
+<!-- =====================================
+     PROMESA FINAL
+===================================== -->
+
+<section class="seccion">
+
+    <article class="papel">
+
+        <h2>Una promesa para ti ♡</h2>
+
+        <p>
+            Mami, no quiero que un día mires atrás
+            y sientas que todos vivieron sus sueños
+            menos tú.
+        </p>
+
+        <p>
+            Quiero verte aprender algo nuevo,
+            salir, reír, bailar, descansar
+            y elegir lo que te haga bien.
+        </p>
+
+        <p>
+            Quiero acompañarte sin decidir por ti.
+        </p>
+
+        <p>
+            Y si un día necesitas empezar de nuevo,
+            que sepas que empezar de nuevo
+            también puede ser una forma de valentía.
+        </p>
+
+        <p>
+            <strong>
+                Tu vida también te pertenece.
+            </strong>
+        </p>
+
+        <p>
+            Todavía hay canciones que no has bailado,
+            lugares que no has conocido
+            y alegrías que mereces descubrir.
+        </p>
+
+        <p class="firma">
+            La próxima canción también es tuya.<br>
+            Con amor, tu niña ♡
+        </p>
+
+    </article>
+
+    <button class="boton" id="abrirPortal">
+        💃 Volver a vivir, solo para ti
+    </button>
+
+</section>
+
+<footer style="font-size:13px;padding:40px 0;">
+    Hecho con todo el amor de tu niña, Ale ♡
+</footer>
+
+</main>
+
+<!-- =====================================
+     PORTAL DE LIBERTAD
+===================================== -->
+
+<div
+    class="portal oculto"
+    id="portal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Un espacio para bailar en libertad">
+
+    <p class="portal-titulo">
+        ✦ Un espacio solo para ti, mami hermosa ✦
+    </p>
+
+    <p id="mensajePortal" aria-live="off"></p>
+
+    <button class="boton" id="cerrarPortal">
+        ✨ Regresar a nuestra historia
+    </button>
+
+</div>
+
+<script>
+"use strict";
+
+// =====================================
+// FUNCIONES GENERALES
+// =====================================
+
+const obtener = id => document.getElementById(id);
+
+const movimientoReducido = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+).matches;
+
+function irA(id) {
+
+    obtener(id).scrollIntoView({
+        behavior: movimientoReducido ? "auto" : "smooth"
+    });
+
+}
+
+// =====================================
+// REPRODUCTOR DE MÚSICA
+// =====================================
+
+const musica = obtener("musica");
+const botonMusica = obtener("botonMusica");
+
+function actualizarBotonMusica() {
+
+    botonMusica.textContent = musica.paused
+        ? "♫ Reproducir nuestra canción"
+        : "♫ Pausar canción";
+
+}
+
+// =====================================
+// ABRIR LA HISTORIA CON MÚSICA
+// =====================================
+
+obtener("abrir").addEventListener("click", () => {
+
+    obtener("contenido").classList.remove("oculto");
+
+    musica.play().then(() => {
+
+        actualizarBotonMusica();
+
+        obtener("estadoMusica").textContent =
+            "Está sonando Mil Años (Versión Salsa) ♡";
+
+    }).catch(() => {
+
+        actualizarBotonMusica();
+
+        obtener("estadoMusica").textContent =
+            "Toca reproducir para escuchar nuestra canción.";
+
+    });
+
+    irA("carta");
+
+});
+
+// =====================================
+// CONTROLES DE MÚSICA
+// =====================================
+
+botonMusica.addEventListener("click", () => {
+
+    if (musica.paused) {
+
+        musica.play().then(() => {
+
+            actualizarBotonMusica();
+
+            obtener("estadoMusica").textContent =
+                "Está sonando Mil Años (Versión Salsa) ♡";
+
+        }).catch(() => {
+
+            actualizarBotonMusica();
+
+            obtener("estadoMusica").textContent =
+                "No se pudo reproducir. Revisa el archivo de música.";
+
+        });
+
+    } else {
+
+        musica.pause();
+
+        actualizarBotonMusica();
+
+        obtener("estadoMusica").textContent =
+            "La canción está en pausa ♡";
+
+    }
+
+});
+
+musica.addEventListener("error", () => {
+
+    obtener("estadoMusica").textContent =
+        "No se encontró la canción. Revisa musica/mil_anos.m4a.";
+
+});
+
+// =====================================
+// NAVEGACIÓN
+// =====================================
+
+document.querySelectorAll("[data-ir]").forEach(boton => {
+
+    boton.addEventListener("click", () => {
+        irA(boton.dataset.ir);
+    });
+
+});
+
+// =====================================
+// ONDAS DE DANZA
+// =====================================
+
+let bailando = false;
+
+obtener("bailar").addEventListener("click", () => {
+
+    bailando = !bailando;
+
+    obtener("ondas").classList.toggle(
+        "bailando",
+        bailando
+    );
+
+    obtener("bailar").textContent = bailando
+        ? "⏸ Detener las ondas"
+        : "✨ Que empiece la danza";
+
+    obtener("fraseDanza").textContent = bailando
+        ? "Siente cómo se mueve el alma. Este momento es tuyo."
+        : "Hoy no tienes que bailar para nadie. Baila por ti.";
+
+});
+
+// =====================================
+// TESOROS DE MAMÁ
+// =====================================
+
+const tesoros = [
+    "Tu nobleza, incluso cuando nadie la ve.",
+    "Tu capacidad de seguir intentando.",
+    "Todo el amor con el que nos has cuidado.",
+    "Las oportunidades que me ayudaste a construir.",
+    "Tu generosidad, que no tiene medida.",
+    "Esa alegría que aparece cuando bailamos.",
+    "Tu valentía para comenzar capítulos nuevos.",
+    "La mujer que eres, más allá de cualquier papel."
+];
+
+let descubiertos = 0;
+
+tesoros.forEach((tesoro, indice) => {
+
+    const boton = document.createElement("button");
+
+    boton.className = "tesoro";
+
+    boton.textContent =
+        "✦ Descubre el tesoro " + (indice + 1);
+
+    boton.addEventListener("click", () => {
+
+        boton.disabled = true;
+        boton.textContent = tesoro;
+
+        descubiertos++;
+
+        obtener("corona").textContent =
+            "👑" + "✨".repeat(descubiertos);
+
+        obtener("mensajeTesoros").textContent =
+            descubiertos === tesoros.length
+                ? "Y aun así, hay mucho más que admiro de ti. ♡"
+                : descubiertos + " de 8 tesoros descubiertos.";
+
+    });
+
+    obtener("listaTesoros").appendChild(boton);
+
+});
+
+// =====================================
+// MENSAJES PARA SU NIÑA INTERIOR
+// =====================================
+
+const frasesNina = [
+    "La niña que fuiste merece ternura, juego y alegría.",
+    "No tienes que ganarte el derecho a descansar.",
+    "Puedes bailar sin miedo a equivocarte.",
+    "Tus sueños no llegaron tarde. Todavía son tuyos.",
+    "No necesitas pedir permiso para sentirte feliz.",
+    "Tu voz, tus gustos y tus decisiones también importan.",
+    "No eres un fracaso por cerrar un capítulo.",
+    "Hoy puedes darte un poquito del cariño que siempre has dado.",
+    "No tienes que cargarlo todo sola, mamá."
+];
+
+let indiceNina = 0;
+let temporizadorNina = null;
+
+obtener("otraFrase").addEventListener("click", () => {
+
+    const mensaje = obtener("mensajeNina");
+
+    mensaje.classList.add("desvanecer");
+
+    clearTimeout(temporizadorNina);
+
+    temporizadorNina = setTimeout(() => {
+
+        mensaje.textContent =
+            frasesNina[indiceNina % frasesNina.length];
+
+        indiceNina++;
+
+        mensaje.classList.remove("desvanecer");
+
+    }, movimientoReducido ? 0 : 750);
+
+});
+
+// =====================================
+// ÁLBUM DE FOTOGRAFÍAS
+// =====================================
+
+const nombresFotos = [
+    "Un recuerdo juntas ♡",
+    "Nuestra danza ✨",
+    "Un momento para siempre 🌷"
+];
+
+nombresFotos.forEach((nombre, indice) => {
+
+    const tarjeta = document.createElement("div");
+    tarjeta.className = "foto";
+
+    const imagen = document.createElement("img");
+
+    imagen.alt = nombre;
+
+    imagen.src =
+        "imagenes/mama" + (indice + 1) + ".jpg";
+
+    imagen.onerror = () => {
+
+        const decoracion = document.createElement("div");
+
+        decoracion.className = "foto-vacia";
+
+        decoracion.textContent =
+            ["♡", "✦", "❀"][indice];
+
+        imagen.replaceWith(decoracion);
+
+    };
+
+    const texto = document.createElement("p");
+    texto.textContent = nombre;
+
+    tarjeta.append(imagen, texto);
+
+    obtener("fotografias").appendChild(tarjeta);
+
+});
+
+// =====================================
+// PORTAL DE LIBERTAD
+// =====================================
+
+const portal = obtener("portal");
+const mensajePortal = obtener("mensajePortal");
+
+const frasesPortal = [
+    "Mami, tu vida también te pertenece.",
+    "Baila como cuando nadie te está mirando.",
+    "No tienes que sufrir para merecer alegría.",
+    "Tus sueños todavía pueden florecer.",
+    "La niña que fuiste merece ser feliz y no reprimida.",
+    "Eres mucho más que todas tus responsabilidades.",
+    "Puedes elegirte sin dejar de amar a los demás.",
+    "Hoy la música es solo para ti. ♡"
+
+];
+
+const posiciones = [
+    { top: "24%", left: "45%" },
+    { top: "36%", left: "63%" },
+    { top: "54%", left: "38%" },
+    { top: "29%", left: "70%" },
+    { top: "48%", left: "57%" }
+];
+
+let portalActivo = false;
+let indicePortal = 0;
+
+let temporizadoresPortal = [];
+let desbordamientoAnterior = "";
+
+function limpiarTemporizadores() {
+
+    temporizadoresPortal.forEach(clearTimeout);
+
+    temporizadoresPortal = [];
+
+}
+
+function mostrarFrasePortal() {
+
+    if (!portalActivo) return;
+
+    mensajePortal.classList.remove("visible");
+
+    const espera = setTimeout(() => {
+
+        if (!portalActivo) return;
+
+        const posicion = posiciones[
+            Math.floor(Math.random() * posiciones.length)
+        ];
+
+        mensajePortal.style.top = posicion.top;
+        mensajePortal.style.left = posicion.left;
+
+        mensajePortal.textContent =
+            frasesPortal[indicePortal % frasesPortal.length];
+
+        indicePortal++;
+
+        mensajePortal.classList.add("visible");
+
+        const desaparecer = setTimeout(() => {
+
+            mensajePortal.classList.remove("visible");
+
+        }, 5300);
+
+        const siguiente = setTimeout(() => {
+
+            mostrarFrasePortal();
+
+        }, 9300);
+
+        temporizadoresPortal.push(
+            desaparecer,
+            siguiente
+        );
+
+    }, movimientoReducido ? 0 : 1700);
+
+    temporizadoresPortal.push(espera);
+
+}
+
+function cerrarPortal() {
+
+    portalActivo = false;
+
+    limpiarTemporizadores();
+
+    portal.classList.add("oculto");
+
+    mensajePortal.classList.remove("visible");
+
+    document.body.style.overflow =
+        desbordamientoAnterior;
+
+    obtener("abrirPortal").focus();
+
+}
+
+obtener("abrirPortal").addEventListener("click", () => {
+
+    desbordamientoAnterior =
+        document.body.style.overflow;
+
+    document.body.style.overflow = "hidden";
+
+    portal.classList.remove("oculto");
+
+    portalActivo = true;
+    indicePortal = 0;
+
+    limpiarTemporizadores();
+
+    mostrarFrasePortal();
+
+    obtener("cerrarPortal").focus();
+
+});
+
+obtener("cerrarPortal").addEventListener(
+    "click",
+    cerrarPortal
+);
+
+document.addEventListener("keydown", evento => {
+
+    if (evento.key === "Escape" && portalActivo) {
+        cerrarPortal();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
